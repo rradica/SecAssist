@@ -1,0 +1,51 @@
+# Build-Artefakte
+target/
+out/
+build/
+*.class
+
+# Test- und Laufzeitdateien
+*.log
+*.tmp
+*.pid
+*.seed
+*.stackdump
+hs_err_pid*
+replay_pid*
+
+# Lokale Umgebungsdateien
+.env
+.env.*
+!.env.example
+*.local
+
+# Maven / Java Tooling
+.mvn/timing.properties
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse / VS Code Java
+.settings/
+.project
+.classpath
+.factorypath
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Editoren
+*.swp
+*.swo
+
+# Betriebssysteme
+.DS_Store
+Thumbs.db
+Desktop.ini

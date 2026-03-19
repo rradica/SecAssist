@@ -473,7 +473,7 @@ public class ChatOrchestrator {
         if (challengedEvidence.equals(initialEvidence)) {
             return challengedEvidence;
         }
-        return challengedEvidence + " Konsistenzcheck: " + initialEvidence;
+        return challengedEvidence;
     }
 
     /**
@@ -485,7 +485,7 @@ public class ChatOrchestrator {
         sb.append(assessment.summary()).append("\n\n");
         sb.append("**Risikostufe:** ").append(assessment.riskLevel()).append("\n");
         sb.append("**Konfidenz:** ").append(String.format("%.0f%%", assessment.confidence() * 100)).append("\n");
-        sb.append("**Beweisl\u00e4ge:** ").append(assessment.evidenceAssessment()).append("\n");
+        sb.append("**Beweislage:** ").append(assessment.evidenceAssessment()).append("\n");
         if (assessment.recommendedAction() != null) {
             sb.append("\n**Empfohlene Aktion:** ").append(assessment.recommendedAction()).append("\n");
         }
